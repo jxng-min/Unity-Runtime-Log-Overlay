@@ -2,6 +2,8 @@
 
 Unity에서 실행 중인 게임 화면 위에 로그를 표시할 수 있는 로그 오버레이입니다.
 
+<img width="1577" height="886" alt="Test" src="https://github.com/user-attachments/assets/a0f435ee-2204-447d-a77e-8fbcdffa9da2" />
+
 <br>
 <br>
 
