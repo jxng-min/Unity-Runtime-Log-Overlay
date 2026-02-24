@@ -5,24 +5,18 @@ Unity에서 실행 중인 게임 화면 위에 로그를 표시할 수 있는 �
 <br>
 <br>
 
-## 📦 설치 방법 (UPM)
+## 📦 설치 방법
 
-### 방법 1: 로컬 패키지로 추가
+### 방법 1. Runtime Logger 디렉터리 복사
 
-1. Unity의 상단 메뉴 → Window > Package Manager
-2. `+` 버튼 → Add package from disk
-3. `Packages/com.jxngmin.runtimelogger` 폴더 선택
+1. 이 레포지터리의 `Runtime Logger` 디렉터리를 다운로드합니다.
+2. 다운로드한 디렉터리를 사용할 프로젝트의 Assets/ 하위에 복사합니다.
 
 <br>
 
-### 방법 2: Git URL로 설치
-
-1. Unity의 상단 메뉴 → `Window` > `Package Manager`
-2. `+` 버튼 → Add package from git URL
-3. 아래의 URL 입력:
-    ```
-    https://github.com/jxng-min/Unity-Runtime-Log-Overlay.git?path=/Packages/com.jxngmin.runtimelogger
-    ```
+### 방법 2. unitypackage 다운로드
+1. 이 레포지터리의 `Runtime Logger.unitypackage`를 다운로드합니다.
+2. Unity 상단 메뉴의 `Assets` > `Import Package` > `Custom Package...`를 통해 임포트합니다.
 
 <br>
 <br>
